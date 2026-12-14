@@ -16,6 +16,7 @@ export const NAV_SECTIONS = [
   "services",
   "about",
   "testimonials",
+  "partners",
   "contact",
 ] as const;
 

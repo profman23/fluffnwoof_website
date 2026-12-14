@@ -4,6 +4,7 @@ import { DoctorsSection } from "@/components/sections/DoctorsSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import { PartnersSection } from "@/components/sections/PartnersSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
@@ -20,6 +21,7 @@ export default function HomePage() {
         <ServicesSection />
         <AboutSection />
         <TestimonialsSection />
+        <PartnersSection />
         <ContactSection />
       </main>
       <Footer />

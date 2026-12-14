@@ -8,6 +8,7 @@
     "services": "Services",
     "about": "Our Story",
     "testimonials": "Reviews",
+    "partners": "Partners",
     "contact": "Contact",
     "bookNow": "Book Now"
   },
@@ -252,6 +253,27 @@
         "spec_4": "Internal Medicine Consultant"
       }
     }
+  },
+  "partners": {
+    "eyebrow": "Partner With Us",
+    "sectionTitle": "Our Trusted Partners",
+    "sectionSubtitle": "We proudly collaborate with brands that share our passion for the health and happiness of every pet.",
+    "featuredBadge": "Official Partner",
+    "items": [
+      {
+        "name": "Soluky",
+        "tagline": "A trusted partner in caring for your pets"
+      }
+    ],
+    "ctaTitle": "Let's Grow Together",
+    "ctaText": "Are you a brand, supplier or organization in the pet care space? Join our network of partners and reach a community that truly cares about pets.",
+    "ctaPoints": [
+      "Exposure to a loyal community of pet owners",
+      "Co-branded campaigns and events",
+      "Long-term, value-driven collaboration"
+    ],
+    "ctaButton": "Become a Partner",
+    "whatsappMessage": "Hello, I'm interested in a partnership with Fluff N' Woof"
   },
   "footer": {
     "copyright": "© 2026 Fluff N' Woof. All rights reserved.",
